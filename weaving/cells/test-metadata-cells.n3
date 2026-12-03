@@ -40,10 +40,7 @@ ex:IFPEN_LIB_FORMING_MA_26_1563 a lbco:forming ;
     lbco:has_input "ex:IFPEN_LIB_CEL_26_404" ;
     lbco:has_output "ex:IFPEN_LIB_CEL_26_404" ;
     lbco:has_participant "ex:HUMAN_1" ;
-    lbco:has_setting "ex:SETTING_4_399",
-        "ex:SETTING_4_400",
-        "ex:SETTING_4_401",
-        "ex:SETTING_4_402" .
+    lbco:has_setting "ex:SETTING_4_399" .
 
 ex:IFPEN_LIB_PRF_26_414 a lbco:characterization_process ;
     lbco:has_participant ex:HUMAN_1,
@@ -68,21 +65,25 @@ ex:IPFEN_PRP_26_1509 a lbco:assemblying ;
     lbco:has_output ex:IFPEN_LIB_CEL_26_399 ;
     lbco:has_setting ex:SETTING_1_399 .
 
-ex:IPFEN_PRP_26_1511 a lbco:assemblying ;
-    lbco:has_ID "PRP-26-1509",
-        "PRP-26-1511" ;
+ex:IPFEN_PRP_26_1510 a lbco:assemblying ;
+    lbco:has_ID "PRP-26-1510" ;
     lbco:has_input ex:IFPEN_LIB_AGT-25-1312,
-        ex:IFPEN_LIB_AGT_25_1312,
         ex:IFPEN_LIB_CEL_26_400,
-        ex:IFPEN_LIB_CEL_26_401,
-        ex:IFPEN_LIB_ELO_26_197,
         ex:IFPEN_LIB_ELO_26_199,
         ex:IFPEN_LIB_ELO_26_400,
         ex:IFPEN_LIB_PRC_25_321 ;
-    lbco:has_output ex:IFPEN_LIB_CEL_26_400,
-        ex:IFPEN_LIB_CEL_26_401 ;
-    lbco:has_setting ex:SETTING_1_400,
-        ex:SETTING_1_401 .
+    lbco:has_output ex:IFPEN_LIB_CEL_26_400 ;
+    lbco:has_setting ex:SETTING_1_400 .
+
+ex:IPFEN_PRP_26_1511 a lbco:assemblying ;
+    lbco:has_ID "PRP-26-1511" ;
+    lbco:has_input ex:IFPEN_LIB_AGT_25_1312,
+        ex:IFPEN_LIB_CEL_26_401,
+        ex:IFPEN_LIB_ELO_26_197,
+        ex:IFPEN_LIB_ELO_26_199,
+        ex:IFPEN_LIB_PRC_25_321 ;
+    lbco:has_output ex:IFPEN_LIB_CEL_26_401 ;
+    lbco:has_setting ex:SETTING_1_401 .
 
 ex:IPFEN_PRP_26_1512 a lbco:assemblying ;
     lbco:has_ID "PRP-26-1512" ;
@@ -291,76 +292,76 @@ ex:SETTING_2_399 a lbco:electrolyte_volume ;
 
 ex:SETTING_2_400 a lbco:electrolyte_volume ;
     sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroL> ;
-    rdfs:comment "Value and unit: 100 microliters" ;
+    rdfs:comment "microliters" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             dqv:isMeasurementOf "ex:volume" ;
             dqv:value 100 ] .
 
 ex:SETTING_2_401 a lbco:electrolyte_volume ;
     sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroL> ;
-    rdfs:comment "Value and unit: 100 microliters" ;
+    rdfs:comment "microliters" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             dqv:isMeasurementOf "ex:volume" ;
             dqv:value 100 ] .
 
 ex:SETTING_2_402 a lbco:electrolyte_volume ;
     sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroL> ;
-    rdfs:comment "Value and unit: 100 microliters" ;
+    rdfs:comment "microliters" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             dqv:isMeasurementOf "ex:volume" ;
             dqv:value 100 ] .
 
 ex:SETTING_3_399 a lbco:temperature ;
-    rdfs:comment "Value and unit: 25 degree Celsius" ;
+    rdfs:comment "degrees Celsius" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/DEG_C> ;
             dqv:isMeasurementOf "ex:temperatureC" ;
             dqv:value 25 ] .
 
 ex:SETTING_3_400 a lbco:temperature ;
-    rdfs:comment "Value and unit: 25 degree Celsius" ;
+    rdfs:comment "degrees Celsius" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/DEG_C> ;
             dqv:isMeasurementOf "ex:temperatureC" ;
             dqv:value 25 ] .
 
 ex:SETTING_3_401 a lbco:temperature ;
-    rdfs:comment "Value and unit: 25 degree Celsius" ;
+    rdfs:comment "degrees Celsius" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/DEG_C> ;
             dqv:isMeasurementOf "ex:temperatureC" ;
             dqv:value 25 ] .
 
 ex:SETTING_3_402 a lbco:temperature ;
-    rdfs:comment "Value and unit: 25 degree Celsius" ;
+    rdfs:comment "degrees Celsius" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/DEG_C> ;
             dqv:isMeasurementOf "ex:temperatureC" ;
             dqv:value 25 ] .
 
 ex:SETTING_4_399 a lbco:charging_current ;
-    rdfs:comment "Value and unit: 2.08E-04 A (0.000208A)" ;
+    rdfs:comment "micro Ampers)" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroA> ;
             dqv:isMeasurementOf "ex:electricIntensity" ;
             dqv:value 2.08e-04 ] .
 
 ex:SETTING_4_400 a lbco:charging_current ;
-    rdfs:comment "Value and unit: 2.08E-04 A (0.000208A)" ;
+    rdfs:comment "microA" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroA> ;
             dqv:isMeasurementOf "ex:electricIntensity" ;
             dqv:value 2.08e-04 ] .
 
 ex:SETTING_4_401 a lbco:charging_current ;
-    rdfs:comment "Value and unit: 2.08E-04 A (0.000208A)" ;
+    rdfs:comment "microA" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroA> ;
             dqv:isMeasurementOf "ex:electricIntensity" ;
             dqv:value 2.08e-04 ] .
 
 ex:SETTING_4_402 a lbco:charging_current ;
-    rdfs:comment "Value and unit: 2.08E-04 A (0.000208A)" ;
+    rdfs:comment "microA" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroA> ;
             dqv:isMeasurementOf "ex:electricIntensity" ;
@@ -431,11 +432,6 @@ ex:IFPEN_LIB_ELO_26_198 a lbco:positive_electrode ;
     lbco:has_property ex:PROPERTY_1_402,
         ex:PROPERTY_2_402 .
 
-ex:IFPEN_LIB_ELO_26_199 a lbco:negative_electrode ;
-    lbco:has_ID "CEL-26-199" ;
-    lbco:has_property "ex:PROPERTY_3_401",
-        "ex:PROPERTY_4_401" .
-
 ex:IFPEN_LIB_ELO_26_200 a lbco:negative_electrode ;
     lbco:has_ID "CEL-26-200" ;
     lbco:has_property "ex:PROPERTY_3_402",
@@ -452,13 +448,13 @@ ex:PROPERTY_1_399 a lbco:electrode_porosity ;
             dqv:value 4e-01 ] .
 
 ex:PROPERTY_1_401 a lbco:electrode_porosity ;
-    rdfs:comment "Value and unit: 40 %" ;
+    rdfs:comment "0..1 ratio" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             dqv:isMeasurementOf "ex:ratio" ;
             dqv:value 4.1e-01 ] .
 
 ex:PROPERTY_1_402 a lbco:electrode_porosity ;
-    rdfs:comment "Value and unit: 40 %" ;
+    rdfs:comment "0..1 ratio" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             dqv:isMeasurementOf "ex:ratio" ;
             dqv:value 4.1e-01 ] .
@@ -471,14 +467,14 @@ ex:PROPERTY_2_399 a lbco:electrode_surface_area ;
             dqv:value 1.131e+00 ] .
 
 ex:PROPERTY_2_401 a lbco:electrode_surface_area ;
-    rdfs:comment "Value and unit: 1.131 cm^2" ;
+    rdfs:comment " cm^2" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
             dqv:isMeasurementOf "ex:surface_area" ;
             dqv:value 1.131e+00 ] .
 
 ex:PROPERTY_2_402 a lbco:electrode_surface_area ;
-    rdfs:comment "Value and unit: 1.131 cm^2" ;
+    rdfs:comment "Vcm^2" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
             dqv:isMeasurementOf "ex:surface_area" ;
@@ -491,19 +487,19 @@ ex:SETTING_1_399 a lbco:number_of_spacers ;
             dqv:value 3 ] .
 
 ex:SETTING_1_400 a lbco:number_of_spacers ;
-    rdfs:comment "Value and unit: 3 units" ;
+    rdfs:comment "Count" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             dqv:isMeasurementOf "ex:count" ;
             dqv:value 3 ] .
 
 ex:SETTING_1_401 a lbco:number_of_spacers ;
-    rdfs:comment "Value and unit: 3 units" ;
+    rdfs:comment "unit count" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             dqv:isMeasurementOf "ex:count" ;
             dqv:value 3 ] .
 
 ex:SETTING_1_402 a lbco:number_of_spacers ;
-    rdfs:comment "Value and unit: 3 units" ;
+    rdfs:comment "unit count" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             dqv:isMeasurementOf "ex:count" ;
             dqv:value 3 ] .
@@ -515,14 +511,19 @@ ex:IFPEN_LIB_AGT_25_1312 a lbco:separator ;
         "ex:PROPERTY_6_399",
         "ex:PROPERTY_6_401" .
 
+ex:IFPEN_LIB_ELO_26_199 a lbco:negative_electrode ;
+    lbco:has_ID "CEL-26-199" ;
+    lbco:has_property "ex:PROPERTY_3_401",
+        "ex:PROPERTY_4_401" .
+
 ex:PROPERTY_1_400 a lbco:electrode_porosity ;
-    rdfs:comment "Value and unit: 40 %" ;
+    rdfs:comment "0..1 ratio" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             dqv:isMeasurementOf "ex:ratio" ;
             dqv:value 4e-01 ] .
 
 ex:PROPERTY_2_400 a lbco:electrode_surface_area ;
-    rdfs:comment "Value and unit: 1.131 cm^2" ;
+    rdfs:comment "cm^2" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
             dqv:isMeasurementOf "ex:surface_area" ;
@@ -543,15 +544,13 @@ ex:IFPEN_LIB_CEL_26_400 a lbco:full_cell ;
         "ex:PROPERTY_C2_400",
         "ex:PROPERTY_C3_400" .
 
-ex:IFPEN_LIB_CEL_26_401 a lbco:full_cell,
-        lbco:negative_electrode ;
+ex:IFPEN_LIB_CEL_26_401 a lbco:full_cell ;
     lbco:has_ID "CEL-26-401" ;
     lbco:has_property "ex:PROPERTY_C1_401",
         "ex:PROPERTY_C2_401",
         "ex:PROPERTY_C3_401" .
 
-ex:IFPEN_LIB_CEL_26_402 a lbco:full_cell,
-        lbco:negative_electrode ;
+ex:IFPEN_LIB_CEL_26_402 a lbco:full_cell ;
     lbco:has_ID "CEL-26-402" ;
     lbco:has_property "ex:PROPERTY_C1_402",
         "ex:PROPERTY_C2_402",

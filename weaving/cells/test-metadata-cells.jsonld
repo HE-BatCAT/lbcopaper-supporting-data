@@ -245,7 +245,7 @@
     {
       "@id": "ex:SETTING_3_399",
       "@type": "lbco:temperature",
-      "rdfs:comment": "Value and unit: 25 degree Celsius",
+      "rdfs:comment": "degrees Celsius",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/DEG_C",
@@ -256,7 +256,7 @@
     {
       "@id": "ex:SETTING_4_399",
       "@type": "lbco:charging_current",
-      "rdfs:comment": "Value and unit: 2.08E-04 A (0.000208A)",
+      "rdfs:comment": "micro Ampers)",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/MicroA",
@@ -420,7 +420,7 @@
     {
       "@id": "ex:PROPERTY_1_400",
       "@type": "lbco:electrode_porosity",
-      "rdfs:comment": "Value and unit: 40 %",
+      "rdfs:comment": "0..1 ratio",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "isMeasurementOf": "ex:ratio",
@@ -430,7 +430,7 @@
     {
       "@id": "ex:PROPERTY_2_400",
       "@type": "lbco:electrode_surface_area",
-      "rdfs:comment": "Value and unit: 1.131 cm^2",
+      "rdfs:comment": "cm^2",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/CentiM2",
@@ -489,7 +489,7 @@
     {
       "@id": "ex:SETTING_1_400",
       "@type": "lbco:number_of_spacers",
-      "rdfs:comment": "Value and unit: 3 units",
+      "rdfs:comment": "Count",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "isMeasurementOf": "ex:count",
@@ -500,7 +500,7 @@
       "@id": "ex:SETTING_2_400",
       "@type": "lbco:electrolyte_volume",
       "unitMeasure": "http://qudt.org/vocab/unit/MicroL",
-      "rdfs:comment": "Value and unit: 100 microliters",
+      "rdfs:comment": "microliters",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "isMeasurementOf": "ex:volume",
@@ -510,7 +510,7 @@
     {
       "@id": "ex:SETTING_3_400",
       "@type": "lbco:temperature",
-      "rdfs:comment": "Value and unit: 25 degree Celsius",
+      "rdfs:comment": "degrees Celsius",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/DEG_C",
@@ -521,7 +521,7 @@
     {
       "@id": "ex:SETTING_4_400",
       "@type": "lbco:charging_current",
-      "rdfs:comment": "Value and unit: 2.08E-04 A (0.000208A)",
+      "rdfs:comment": "microA",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/MicroA",
@@ -590,9 +590,9 @@
       ]
     },
     {
-      "@id": "ex:IPFEN_PRP_26_1511",
+      "@id": "ex:IPFEN_PRP_26_1510",
       "@type": "lbco:assemblying",
-      "lbco:has_ID": "PRP-26-1511",
+      "lbco:has_ID": "PRP-26-1510",
       "lbco:has_input": [
         {
           "@id": "ex:IFPEN_LIB_ELO_26_199",
@@ -643,15 +643,6 @@
       "lbco:has_ID": "girodn"
     },
     {
-      "@id": "ex:IFPEN_LIB_FORMING_MA_26_1563",
-      "@type": "lbco:forming",
-      "lbco:has_ID": "MA-26-1563",
-      "lbco:has_input": "ex:IFPEN_LIB_CEL_26_404",
-      "lbco:has_output": "ex:IFPEN_LIB_CEL_26_404",
-      "lbco:has_participant": "ex:HUMAN_1",
-      "lbco:has_setting": "ex:SETTING_4_400"
-    },
-    {
       "@id": "ex:PROPERTY_C1_401",
       "@type": "lbco:full_cell_capacity",
       "hasQualityMeasurement": {
@@ -685,7 +676,7 @@
     {
       "@id": "ex:PROPERTY_1_401",
       "@type": "lbco:electrode_porosity",
-      "rdfs:comment": "Value and unit: 40 %",
+      "rdfs:comment": "0..1 ratio",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "isMeasurementOf": "ex:ratio",
@@ -695,7 +686,7 @@
     {
       "@id": "ex:PROPERTY_2_401",
       "@type": "lbco:electrode_surface_area",
-      "rdfs:comment": "Value and unit: 1.131 cm^2",
+      "rdfs:comment": " cm^2",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/CentiM2",
@@ -754,7 +745,7 @@
     {
       "@id": "ex:SETTING_1_401",
       "@type": "lbco:number_of_spacers",
-      "rdfs:comment": "Value and unit: 3 units",
+      "rdfs:comment": "unit count",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "isMeasurementOf": "ex:count",
@@ -765,7 +756,7 @@
       "@id": "ex:SETTING_2_401",
       "@type": "lbco:electrolyte_volume",
       "unitMeasure": "http://qudt.org/vocab/unit/MicroL",
-      "rdfs:comment": "Value and unit: 100 microliters",
+      "rdfs:comment": "microliters",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "isMeasurementOf": "ex:volume",
@@ -775,7 +766,7 @@
     {
       "@id": "ex:SETTING_3_401",
       "@type": "lbco:temperature",
-      "rdfs:comment": "Value and unit: 25 degree Celsius",
+      "rdfs:comment": "degrees Celsius",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/DEG_C",
@@ -786,7 +777,7 @@
     {
       "@id": "ex:SETTING_4_401",
       "@type": "lbco:charging_current",
-      "rdfs:comment": "Value and unit: 2.08E-04 A (0.000208A)",
+      "rdfs:comment": "microA",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/MicroA",
@@ -857,7 +848,7 @@
     {
       "@id": "ex:IPFEN_PRP_26_1511",
       "@type": "lbco:assemblying",
-      "lbco:has_ID": "PRP-26-1509",
+      "lbco:has_ID": "PRP-26-1511",
       "lbco:has_input": [
         {
           "@id": "ex:IFPEN_LIB_ELO_26_199",
@@ -873,7 +864,7 @@
         },
         {
           "@id": "ex:IFPEN_LIB_CEL_26_401",
-          "@type": "lbco:negative_electrode"
+          "@type": "lbco:full_cell"
         },
         {
           "@id": "ex:IFPEN_LIB_ELO_26_197",
@@ -906,15 +897,6 @@
       "@id": "ex:HUMAN_1",
       "@type": "lbco:human_agent",
       "lbco:has_ID": "girodn"
-    },
-    {
-      "@id": "ex:IFPEN_LIB_FORMING_MA_26_1563",
-      "@type": "lbco:forming",
-      "lbco:has_ID": "MA-26-1563",
-      "lbco:has_input": "ex:IFPEN_LIB_CEL_26_404",
-      "lbco:has_output": "ex:IFPEN_LIB_CEL_26_404",
-      "lbco:has_participant": "ex:HUMAN_1",
-      "lbco:has_setting": "ex:SETTING_4_401"
     },
     {
       "@id": "ex:PROPERTY_C1_402",
@@ -950,7 +932,7 @@
     {
       "@id": "ex:PROPERTY_1_402",
       "@type": "lbco:electrode_porosity",
-      "rdfs:comment": "Value and unit: 40 %",
+      "rdfs:comment": "0..1 ratio",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "isMeasurementOf": "ex:ratio",
@@ -960,7 +942,7 @@
     {
       "@id": "ex:PROPERTY_2_402",
       "@type": "lbco:electrode_surface_area",
-      "rdfs:comment": "Value and unit: 1.131 cm^2",
+      "rdfs:comment": "Vcm^2",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/CentiM2",
@@ -1019,7 +1001,7 @@
     {
       "@id": "ex:SETTING_1_402",
       "@type": "lbco:number_of_spacers",
-      "rdfs:comment": "Value and unit: 3 units",
+      "rdfs:comment": "unit count",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "isMeasurementOf": "ex:count",
@@ -1030,7 +1012,7 @@
       "@id": "ex:SETTING_2_402",
       "@type": "lbco:electrolyte_volume",
       "unitMeasure": "http://qudt.org/vocab/unit/MicroL",
-      "rdfs:comment": "Value and unit: 100 microliters",
+      "rdfs:comment": "microliters",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "isMeasurementOf": "ex:volume",
@@ -1040,7 +1022,7 @@
     {
       "@id": "ex:SETTING_3_402",
       "@type": "lbco:temperature",
-      "rdfs:comment": "Value and unit: 25 degree Celsius",
+      "rdfs:comment": "degrees Celsius",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/DEG_C",
@@ -1051,7 +1033,7 @@
     {
       "@id": "ex:SETTING_4_402",
       "@type": "lbco:charging_current",
-      "rdfs:comment": "Value and unit: 2.08E-04 A (0.000208A)",
+      "rdfs:comment": "microA",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
         "unitMeasure": "http://qudt.org/vocab/unit/MicroA",
@@ -1138,7 +1120,7 @@
         },
         {
           "@id": "ex:IFPEN_LIB_CEL_26_402",
-          "@type": "lbco:negative_electrode"
+          "@type": "lbco:full_cell"
         },
         {
           "@id": "ex:IFPEN_LIB_ELO_26_198",
@@ -1171,15 +1153,7 @@
       "@id": "ex:HUMAN_1",
       "@type": "lbco:human_agent",
       "lbco:has_ID": "girodn"
-    },
-    {
-      "@id": "ex:IFPEN_LIB_FORMING_MA_26_1563",
-      "@type": "lbco:forming",
-      "lbco:has_ID": "MA-26-1563",
-      "lbco:has_input": "ex:IFPEN_LIB_CEL_26_404",
-      "lbco:has_output": "ex:IFPEN_LIB_CEL_26_404",
-      "lbco:has_participant": "ex:HUMAN_1",
-      "lbco:has_setting": "ex:SETTING_4_402"
     }
+
   ]
 }
