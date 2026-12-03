@@ -35,7 +35,7 @@
   },
   "@graph": [
     {
-      "@id": "https://w3id.org/batcat/scenarios/optimization_example",
+      "@id": "https://w3id.org/batcat/scenarios/lib_cell_example",
       "dcterms:contributor": [
         "Daniele Toti (ORCID 0000-0002-9668-6961)",
         "Gerhard Goldbeck (ORCID 0000-0002-4181-2852)",
@@ -122,7 +122,7 @@
       "inDimension": "dqv:precision"
     },
     {
-      "@id": "PROPERTY_C1_399",
+      "@id": "ex:PROPERTY_C1_399",
       "@type": "lbco:full_cell_capacity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -133,7 +133,7 @@
       "computedOn":"9f9b19f495b1d64e2a576ff09217157b"
     },
     {
-      "@id": "PROPERTY_C2_399",
+      "@id": "ex:PROPERTY_C2_399",
       "@type": "lbco:cell_minimum_voltage",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -143,7 +143,7 @@
       }
     },
     {
-      "@id": "PROPERTY_C3_399",
+      "@id": "ex:PROPERTY_C3_399",
       "@type": "lbco:full_cell_capacity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -174,7 +174,7 @@
       }
     },
     {
-      "@id": "PROPERTY_3_399",
+      "@id": "ex:PROPERTY_3_399",
       "@type": "lbco:electrode_porosity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -183,7 +183,7 @@
       }
     },
     {
-      "@id": "PROPERTY_4_399",
+      "@id": "ex:PROPERTY_4_399",
       "@type": "lbco:electrode_surface_area",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -193,7 +193,7 @@
       }
     },
     {
-      "@id": "PROPERTY_5_399",
+      "@id": "ex:PROPERTY_5_399",
       "@type": "lbco:separator_porosity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -202,7 +202,7 @@
       }
     },
     {
-      "@id": "PROPERTY_6_399",
+      "@id": "ex:PROPERTY_6_399",
       "@type": "lbco:separator_thickness",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -212,7 +212,7 @@
       }
     },
     {
-      "@id": "PROPERTY_7_399",
+      "@id": "ex:PROPERTY_7_399",
       "@type": "lbco:electrolyte_composition",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -254,7 +254,7 @@
       }
     },
     {
-      "@id": "ex:SETTING_4",
+      "@id": "ex:SETTING_4_399",
       "@type": "lbco:charging_current",
       "rdfs:comment": "Value and unit: 2.08E-04 A (0.000208A)",
       "hasQualityMeasurement": {
@@ -339,11 +339,11 @@
         },
         {
           "@id": "ex:IFPEN_LIB_PRC_25_321",
-          "@type": "lbco:negative_electrode"
+          "@type": "lbco:electrolyte"
         },
         {
           "@id": "ex:IFPEN_LIB_CEL_26_399",
-          "@type": "lbco:negative_electrode"
+          "@type": "lbco:full_cell"
         },
         {
           "@id": "ex:IFPEN_LIB_ELO_26_193",
@@ -387,7 +387,7 @@
       "lbco:has_setting": "ex:SETTING_4_399"
     },
     {
-      "@id": "PROPERTY_C1_400",
+      "@id": "ex:PROPERTY_C1_400",
       "@type": "lbco:full_cell_capacity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -398,7 +398,7 @@
       "computedOn":"d968526b1b31c7a1157b20cd82c97481"
     },
     {
-      "@id": "PROPERTY_C2_400",
+      "@id": "ex:PROPERTY_C2_400",
       "@type": "lbco:cell_minimum_voltage",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -408,7 +408,7 @@
       }
     },
     {
-      "@id": "PROPERTY_C3_400",
+      "@id": "ex:PROPERTY_C3_400",
       "@type": "lbco:full_cell_capacity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -439,7 +439,7 @@
       }
     },
     {
-      "@id": "PROPERTY_3_400",
+      "@id": "ex:PROPERTY_3_400",
       "@type": "lbco:electrode_porosity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -448,7 +448,7 @@
       }
     },
     {
-      "@id": "PROPERTY_4_400",
+      "@id": "ex:PROPERTY_4_400",
       "@type": "lbco:electrode_surface_area",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -458,7 +458,7 @@
       }
     },
     {
-      "@id": "PROPERTY_5_400",
+      "@id": "ex:PROPERTY_5_400",
       "@type": "lbco:separator_porosity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -467,7 +467,7 @@
       }
     },
     {
-      "@id": "PROPERTY_6_400",
+      "@id": "ex:PROPERTY_6_400",
       "@type": "lbco:separator_thickness",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -477,7 +477,7 @@
       }
     },
     {
-      "@id": "PROPERTY_7_400",
+      "@id": "ex:PROPERTY_7_400",
       "@type": "lbco:electrolyte_composition",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -604,11 +604,11 @@
         },
         {
           "@id": "ex:IFPEN_LIB_PRC_25_321",
-          "@type": "lbco:negative_electrode"
+          "@type": "lbco:electrolyte"
         },
         {
           "@id": "ex:IFPEN_LIB_CEL_26_400",
-          "@type": "lbco:negative_electrode"
+          "@type": "lbco:full_cell"
         },
         {
           "@id": "ex:IFPEN_LIB_ELO_26_400",
@@ -652,7 +652,7 @@
       "lbco:has_setting": "ex:SETTING_4_400"
     },
     {
-      "@id": "PROPERTY_C1_401",
+      "@id": "ex:PROPERTY_C1_401",
       "@type": "lbco:full_cell_capacity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -663,7 +663,7 @@
       "computedOn":"d395b76b826f7e390ca0f67c0f81d798"
     },
     {
-      "@id": "PROPERTY_C2_401",
+      "@id": "ex:PROPERTY_C2_401",
       "@type": "lbco:cell_minimum_voltage",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -673,7 +673,7 @@
       }
     },
     {
-      "@id": "PROPERTY_C3_401",
+      "@id": "ex:PROPERTY_C3_401",
       "@type": "lbco:full_cell_capacity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -704,7 +704,7 @@
       }
     },
     {
-      "@id": "PROPERTY_3_401",
+      "@id": "ex:PROPERTY_3_401",
       "@type": "lbco:electrode_porosity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -713,7 +713,7 @@
       }
     },
     {
-      "@id": "PROPERTY_4_401",
+      "@id": "ex:PROPERTY_4_401",
       "@type": "lbco:electrode_surface_area",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -723,7 +723,7 @@
       }
     },
     {
-      "@id": "PROPERTY_5_401",
+      "@id": "ex:PROPERTY_5_401",
       "@type": "lbco:separator_porosity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -732,7 +732,7 @@
       }
     },
     {
-      "@id": "PROPERTY_6_401",
+      "@id": "ex:PROPERTY_6_401",
       "@type": "lbco:separator_thickness",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -742,7 +742,7 @@
       }
     },
     {
-      "@id": "PROPERTY_7_401",
+      "@id": "ex:PROPERTY_7_401",
       "@type": "lbco:electrolyte_composition",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -869,7 +869,7 @@
         },
         {
           "@id": "ex:IFPEN_LIB_PRC_25_321",
-          "@type": "lbco:negative_electrode"
+          "@type": "lbco:electrolyte"
         },
         {
           "@id": "ex:IFPEN_LIB_CEL_26_401",
@@ -917,7 +917,7 @@
       "lbco:has_setting": "ex:SETTING_4_401"
     },
     {
-      "@id": "PROPERTY_C1_402",
+      "@id": "ex:PROPERTY_C1_402",
       "@type": "lbco:full_cell_capacity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -928,7 +928,7 @@
       "computedOn":"1ca048ae6ecefea1c76bfc881c002a1f"
     },
     {
-      "@id": "PROPERTY_C2_402",
+      "@id": "ex:PROPERTY_C2_402",
       "@type": "lbco:cell_minimum_voltage",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -938,7 +938,7 @@
       }
     },
     {
-      "@id": "PROPERTY_C3_402",
+      "@id": "ex:PROPERTY_C3_402",
       "@type": "lbco:full_cell_capacity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -969,7 +969,7 @@
       }
     },
     {
-      "@id": "PROPERTY_3_402",
+      "@id": "ex:PROPERTY_3_402",
       "@type": "lbco:electrode_porosity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -978,7 +978,7 @@
       }
     },
     {
-      "@id": "PROPERTY_4_402",
+      "@id": "ex:PROPERTY_4_402",
       "@type": "lbco:electrode_surface_area",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -988,7 +988,7 @@
       }
     },
     {
-      "@id": "PROPERTY_5_402",
+      "@id": "ex:PROPERTY_5_402",
       "@type": "lbco:separator_porosity",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -997,7 +997,7 @@
       }
     },
     {
-      "@id": "PROPERTY_6_402",
+      "@id": "ex:PROPERTY_6_402",
       "@type": "lbco:separator_thickness",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -1007,7 +1007,7 @@
       }
     },
     {
-      "@id": "PROPERTY_7_402",
+      "@id": "ex:PROPERTY_7_402",
       "@type": "lbco:electrolyte_composition",
       "hasQualityMeasurement": {
         "@type": "QualityMeasurement",
@@ -1134,7 +1134,7 @@
         },
         {
           "@id": "ex:IFPEN_LIB_PRC_25_321",
-          "@type": "lbco:negative_electrode"
+          "@type": "lbco:electrolyte"
         },
         {
           "@id": "ex:IFPEN_LIB_CEL_26_402",

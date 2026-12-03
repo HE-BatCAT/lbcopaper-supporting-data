@@ -9,193 +9,22 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xs: <http://www.w3.org/2001/XMLSchema#> .
 
-<http://issemantic.net/PROPERTY_3_399> a lbco:electrode_porosity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            dqv:isMeasurementOf "ex:ratio" ;
-            dqv:value 3.1e-01 ] .
-
-<http://issemantic.net/PROPERTY_3_400> a lbco:electrode_porosity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            dqv:isMeasurementOf "ex:ratio" ;
-            dqv:value 3.1e-01 ] .
-
-<http://issemantic.net/PROPERTY_3_401> a lbco:electrode_porosity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            dqv:isMeasurementOf "ex:ratio" ;
-            dqv:value 3.1e-01 ] .
-
-<http://issemantic.net/PROPERTY_3_402> a lbco:electrode_porosity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            dqv:isMeasurementOf "ex:ratio" ;
-            dqv:value 3.1e-01 ] .
-
-<http://issemantic.net/PROPERTY_4_399> a lbco:electrode_surface_area ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
-            dqv:isMeasurementOf "ex:surface_area" ;
-            dqv:value 1.539e+00 ] .
-
-<http://issemantic.net/PROPERTY_4_400> a lbco:electrode_surface_area ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
-            dqv:isMeasurementOf "ex:surface_area" ;
-            dqv:value 1.539e+00 ] .
-
-<http://issemantic.net/PROPERTY_4_401> a lbco:electrode_surface_area ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
-            dqv:isMeasurementOf "ex:surface_area" ;
-            dqv:value 1.539e+00 ] .
-
-<http://issemantic.net/PROPERTY_4_402> a lbco:electrode_surface_area ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
-            dqv:isMeasurementOf "ex:surface_area" ;
-            dqv:value 1.539e+00 ] .
-
-<http://issemantic.net/PROPERTY_5_399> a lbco:separator_porosity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            dqv:isMeasurementOf "ex:ratio" ;
-            dqv:value 3.9e-01 ] .
-
-<http://issemantic.net/PROPERTY_5_400> a lbco:separator_porosity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            dqv:isMeasurementOf "ex:ratio" ;
-            dqv:value 4.4e-01 ] .
-
-<http://issemantic.net/PROPERTY_5_401> a lbco:separator_porosity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            dqv:isMeasurementOf "ex:ratio" ;
-            dqv:value 3.9e-01 ] .
-
-<http://issemantic.net/PROPERTY_5_402> a lbco:separator_porosity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            dqv:isMeasurementOf "ex:ratio" ;
-            dqv:value 4.4e-01 ] .
-
-<http://issemantic.net/PROPERTY_6_399> a lbco:separator_thickness ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
-            dqv:isMeasurementOf "ex:count" ;
-            dqv:value 25 ] .
-
-<http://issemantic.net/PROPERTY_6_400> a lbco:separator_thickness ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
-            dqv:isMeasurementOf "ex:count" ;
-            dqv:value 20 ] .
-
-<http://issemantic.net/PROPERTY_6_401> a lbco:separator_thickness ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
-            dqv:isMeasurementOf "ex:count" ;
-            dqv:value 25 ] .
-
-<http://issemantic.net/PROPERTY_6_402> a lbco:separator_thickness ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
-            dqv:isMeasurementOf "ex:count" ;
-            dqv:value 20 ] .
-
-<http://issemantic.net/PROPERTY_7_399> a lbco:electrolyte_composition ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
-            dqv:isMeasurementOf "ex:surface_area" ;
-            dqv:value 25 ] .
-
-<http://issemantic.net/PROPERTY_7_400> a lbco:electrolyte_composition ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
-            dqv:isMeasurementOf "ex:surface_area" ;
-            dqv:value 25 ] .
-
-<http://issemantic.net/PROPERTY_7_401> a lbco:electrolyte_composition ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
-            dqv:isMeasurementOf "ex:surface_area" ;
-            dqv:value 25 ] .
-
-<http://issemantic.net/PROPERTY_7_402> a lbco:electrolyte_composition ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
-            dqv:isMeasurementOf "ex:surface_area" ;
-            dqv:value 25 ] .
-
-<http://issemantic.net/PROPERTY_C1_399> a lbco:full_cell_capacity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
-            dqv:isMeasurementOf "ex:charge" ;
-            dqv:value 2.28e+00 ] ;
-    ns1:dqv:computedOn <http://issemantic.net/9f9b19f495b1d64e2a576ff09217157b> .
-
-<http://issemantic.net/PROPERTY_C1_400> a lbco:full_cell_capacity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
-            dqv:isMeasurementOf "ex:charge" ;
-            dqv:value 2.28e+00 ] ;
-    ns1:dqv:computedOn <http://issemantic.net/d968526b1b31c7a1157b20cd82c97481> .
-
-<http://issemantic.net/PROPERTY_C1_401> a lbco:full_cell_capacity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
-            dqv:isMeasurementOf "ex:charge" ;
-            dqv:value 2.09e+00 ] ;
-    ns1:dqv:computedOn <http://issemantic.net/d395b76b826f7e390ca0f67c0f81d798> .
-
-<http://issemantic.net/PROPERTY_C1_402> a lbco:full_cell_capacity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
-            dqv:isMeasurementOf "ex:charge" ;
-            dqv:value 2.09e+00 ] ;
-    ns1:dqv:computedOn <http://issemantic.net/1ca048ae6ecefea1c76bfc881c002a1f> .
-
-<http://issemantic.net/PROPERTY_C2_399> a lbco:cell_minimum_voltage ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
-            dqv:isMeasurementOf "ex:voltage" ;
-            dqv:value 2.5e+00 ] .
-
-<http://issemantic.net/PROPERTY_C2_400> a lbco:cell_minimum_voltage ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
-            dqv:isMeasurementOf "ex:voltage" ;
-            dqv:value 2.5e+00 ] .
-
-<http://issemantic.net/PROPERTY_C2_401> a lbco:cell_minimum_voltage ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
-            dqv:isMeasurementOf "ex:voltage" ;
-            dqv:value 3.8e+00 ] .
-
-<http://issemantic.net/PROPERTY_C2_402> a lbco:cell_minimum_voltage ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
-            dqv:isMeasurementOf "ex:voltage" ;
-            dqv:value 3.8e+00 ] .
-
-<http://issemantic.net/PROPERTY_C3_399> a lbco:full_cell_capacity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
-            dqv:isMeasurementOf "ex:voltage" ;
-            dqv:value 4.2e+00 ] .
-
-<http://issemantic.net/PROPERTY_C3_400> a lbco:full_cell_capacity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
-            dqv:isMeasurementOf "ex:voltage" ;
-            dqv:value 4.2e+00 ] .
-
-<http://issemantic.net/PROPERTY_C3_401> a lbco:full_cell_capacity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
-            dqv:isMeasurementOf "ex:voltage" ;
-            dqv:value 4.2e+00 ] .
-
-<http://issemantic.net/PROPERTY_C3_402> a lbco:full_cell_capacity ;
-    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
-            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
-            dqv:isMeasurementOf "ex:voltage" ;
-            dqv:value 4.2e+00 ] .
+<https://w3id.org/batcat/scenarios/lib_cell_example> dcterms:contributor "Daniele Toti (ORCID 0000-0002-9668-6961)",
+        "Gerhard Goldbeck (ORCID 0000-0002-4181-2852)",
+        "Martin T. Horsch (ORCID 0000-0002-9464-6739)" ;
+    dcterms:creator "Martin Petit (ORCID 0000-0002-4226-6689)",
+        "Noel Vizcaino (ORCID 0000-0001-7608-9484)",
+        "Silvia Chiacchiera (ORCID 0000-0003-0422-7870)" ;
+    dcterms:license "https://www.gnu.org/licenses/lgpl-3.0.en.html" ;
+    dcterms:modified "2026-11-04" ;
+    dcterms:title "BatCAT core ontologies: LIB cell example" ;
+    rdfs:comment """The authors acknowledge funding from the European Union's Horizon Europe research and
+innovation programme under grant agreement no. 101137725, Battery Cell Assembly Twin (BatCAT).""";
+    owl:imports <https://w3id.org/batcat/battery>,
+        <https://w3id.org/batcat/characterization>,
+        <https://w3id.org/batcat/higher>,
+        <https://w3id.org/batcat/manufacturing> ;
+    owl:versionInfo "version 0.1.0" .
 
 ex:IFPEN_LIB_AGT_24_10377 a lbco:separator ;
     rdfs:comment "three-layer PP/PE/PP structure" ;
@@ -265,6 +94,194 @@ ex:IPFEN_PRP_26_1512 a lbco:assemblying ;
     lbco:has_output ex:IFPEN_LIB_CEL_26_402 ;
     lbco:has_setting ex:SETTING_1_402 .
 
+ex:PROPERTY_3_399 a lbco:electrode_porosity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            dqv:isMeasurementOf "ex:ratio" ;
+            dqv:value 3.1e-01 ] .
+
+ex:PROPERTY_3_400 a lbco:electrode_porosity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            dqv:isMeasurementOf "ex:ratio" ;
+            dqv:value 3.1e-01 ] .
+
+ex:PROPERTY_3_401 a lbco:electrode_porosity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            dqv:isMeasurementOf "ex:ratio" ;
+            dqv:value 3.1e-01 ] .
+
+ex:PROPERTY_3_402 a lbco:electrode_porosity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            dqv:isMeasurementOf "ex:ratio" ;
+            dqv:value 3.1e-01 ] .
+
+ex:PROPERTY_4_399 a lbco:electrode_surface_area ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
+            dqv:isMeasurementOf "ex:surface_area" ;
+            dqv:value 1.539e+00 ] .
+
+ex:PROPERTY_4_400 a lbco:electrode_surface_area ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
+            dqv:isMeasurementOf "ex:surface_area" ;
+            dqv:value 1.539e+00 ] .
+
+ex:PROPERTY_4_401 a lbco:electrode_surface_area ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
+            dqv:isMeasurementOf "ex:surface_area" ;
+            dqv:value 1.539e+00 ] .
+
+ex:PROPERTY_4_402 a lbco:electrode_surface_area ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/CentiM2> ;
+            dqv:isMeasurementOf "ex:surface_area" ;
+            dqv:value 1.539e+00 ] .
+
+ex:PROPERTY_5_399 a lbco:separator_porosity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            dqv:isMeasurementOf "ex:ratio" ;
+            dqv:value 3.9e-01 ] .
+
+ex:PROPERTY_5_400 a lbco:separator_porosity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            dqv:isMeasurementOf "ex:ratio" ;
+            dqv:value 4.4e-01 ] .
+
+ex:PROPERTY_5_401 a lbco:separator_porosity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            dqv:isMeasurementOf "ex:ratio" ;
+            dqv:value 3.9e-01 ] .
+
+ex:PROPERTY_5_402 a lbco:separator_porosity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            dqv:isMeasurementOf "ex:ratio" ;
+            dqv:value 4.4e-01 ] .
+
+ex:PROPERTY_6_399 a lbco:separator_thickness ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
+            dqv:isMeasurementOf "ex:count" ;
+            dqv:value 25 ] .
+
+ex:PROPERTY_6_400 a lbco:separator_thickness ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
+            dqv:isMeasurementOf "ex:count" ;
+            dqv:value 20 ] .
+
+ex:PROPERTY_6_401 a lbco:separator_thickness ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
+            dqv:isMeasurementOf "ex:count" ;
+            dqv:value 25 ] .
+
+ex:PROPERTY_6_402 a lbco:separator_thickness ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
+            dqv:isMeasurementOf "ex:count" ;
+            dqv:value 20 ] .
+
+ex:PROPERTY_7_399 a lbco:electrolyte_composition ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
+            dqv:isMeasurementOf "ex:surface_area" ;
+            dqv:value 25 ] .
+
+ex:PROPERTY_7_400 a lbco:electrolyte_composition ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
+            dqv:isMeasurementOf "ex:surface_area" ;
+            dqv:value 25 ] .
+
+ex:PROPERTY_7_401 a lbco:electrolyte_composition ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
+            dqv:isMeasurementOf "ex:surface_area" ;
+            dqv:value 25 ] .
+
+ex:PROPERTY_7_402 a lbco:electrolyte_composition ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroM> ;
+            dqv:isMeasurementOf "ex:surface_area" ;
+            dqv:value 25 ] .
+
+ex:PROPERTY_C1_399 a lbco:full_cell_capacity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
+            dqv:isMeasurementOf "ex:charge" ;
+            dqv:value 2.28e+00 ] ;
+    ns1:dqv:computedOn <http://issemantic.net/9f9b19f495b1d64e2a576ff09217157b> .
+
+ex:PROPERTY_C1_400 a lbco:full_cell_capacity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
+            dqv:isMeasurementOf "ex:charge" ;
+            dqv:value 2.28e+00 ] ;
+    ns1:dqv:computedOn <http://issemantic.net/d968526b1b31c7a1157b20cd82c97481> .
+
+ex:PROPERTY_C1_401 a lbco:full_cell_capacity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
+            dqv:isMeasurementOf "ex:charge" ;
+            dqv:value 2.09e+00 ] ;
+    ns1:dqv:computedOn <http://issemantic.net/d395b76b826f7e390ca0f67c0f81d798> .
+
+ex:PROPERTY_C1_402 a lbco:full_cell_capacity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
+            dqv:isMeasurementOf "ex:charge" ;
+            dqv:value 2.09e+00 ] ;
+    ns1:dqv:computedOn <http://issemantic.net/1ca048ae6ecefea1c76bfc881c002a1f> .
+
+ex:PROPERTY_C2_399 a lbco:cell_minimum_voltage ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
+            dqv:isMeasurementOf "ex:voltage" ;
+            dqv:value 2.5e+00 ] .
+
+ex:PROPERTY_C2_400 a lbco:cell_minimum_voltage ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
+            dqv:isMeasurementOf "ex:voltage" ;
+            dqv:value 2.5e+00 ] .
+
+ex:PROPERTY_C2_401 a lbco:cell_minimum_voltage ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
+            dqv:isMeasurementOf "ex:voltage" ;
+            dqv:value 3.8e+00 ] .
+
+ex:PROPERTY_C2_402 a lbco:cell_minimum_voltage ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
+            dqv:isMeasurementOf "ex:voltage" ;
+            dqv:value 3.8e+00 ] .
+
+ex:PROPERTY_C3_399 a lbco:full_cell_capacity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
+            dqv:isMeasurementOf "ex:voltage" ;
+            dqv:value 4.2e+00 ] .
+
+ex:PROPERTY_C3_400 a lbco:full_cell_capacity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
+            dqv:isMeasurementOf "ex:voltage" ;
+            dqv:value 4.2e+00 ] .
+
+ex:PROPERTY_C3_401 a lbco:full_cell_capacity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
+            dqv:isMeasurementOf "ex:voltage" ;
+            dqv:value 4.2e+00 ] .
+
+ex:PROPERTY_C3_402 a lbco:full_cell_capacity ;
+    dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
+            sdmxa:unitMeasure <http://qudt.org/vocab/unit/V> ;
+            dqv:isMeasurementOf "ex:voltage" ;
+            dqv:value 4.2e+00 ] .
+
 ex:SETTING_2_399 a lbco:electrolyte_volume ;
     sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroL> ;
     rdfs:comment "Value and unit: 100 microliters" ;
@@ -321,7 +338,7 @@ ex:SETTING_3_402 a lbco:temperature ;
             dqv:isMeasurementOf "ex:temperatureC" ;
             dqv:value 25 ] .
 
-ex:SETTING_4 a lbco:charging_current ;
+ex:SETTING_4_399 a lbco:charging_current ;
     rdfs:comment "Value and unit: 2.08E-04 A (0.000208A)" ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MicroA> ;
@@ -387,23 +404,6 @@ ex:volume a dqv:Metric ;
     skos:definition "Volume in litres" ;
     dqv:expectedDataType "xsd:double" ;
     dqv:inDimension "dqv:precision" .
-
-<https://w3id.org/batcat/scenarios/optimization_example> dcterms:contributor "Daniele Toti (ORCID 0000-0002-9668-6961)",
-        "Gerhard Goldbeck (ORCID 0000-0002-4181-2852)",
-        "Martin T. Horsch (ORCID 0000-0002-9464-6739)" ;
-    dcterms:creator "Martin Petit (ORCID 0000-0002-4226-6689)",
-        "Noel Vizcaino (ORCID 0000-0001-7608-9484)",
-        "Silvia Chiacchiera (ORCID 0000-0003-0422-7870)" ;
-    dcterms:license "https://www.gnu.org/licenses/lgpl-3.0.en.html" ;
-    dcterms:modified "2026-11-04" ;
-    dcterms:title "BatCAT core ontologies: LIB cell example" ;
-    rdfs:comment """The authors acknowledge funding from the European Union's Horizon Europe research and
-innovation programme under grant agreement no. 101137725, Battery Cell Assembly Twin (BatCAT).""";
-    owl:imports <https://w3id.org/batcat/battery>,
-        <https://w3id.org/batcat/characterization>,
-        <https://w3id.org/batcat/higher>,
-        <https://w3id.org/batcat/manufacturing> ;
-    owl:versionInfo "version 0.1.0" .
 
 ex:IFPEN_LIB_AGT-24-10377 a lbco:separator ;
     rdfs:comment "three-layer PP/PE/PP structure" ;
@@ -531,15 +531,13 @@ ex:PROPERTY_2_400 a lbco:electrode_surface_area ;
 ex:HUMAN_1 a lbco:human_agent ;
     lbco:has_ID "girodn" .
 
-ex:IFPEN_LIB_CEL_26_399 a lbco:full_cell,
-        lbco:negative_electrode ;
+ex:IFPEN_LIB_CEL_26_399 a lbco:full_cell ;
     lbco:has_ID "CEL-26-399" ;
     lbco:has_property "ex:PROPERTY_C1_399",
         "ex:PROPERTY_C2_399",
         "ex:PROPERTY_C3_399" .
 
-ex:IFPEN_LIB_CEL_26_400 a lbco:full_cell,
-        lbco:negative_electrode ;
+ex:IFPEN_LIB_CEL_26_400 a lbco:full_cell ;
     lbco:has_ID "CEL-26-400" ;
     lbco:has_property "ex:PROPERTY_C1_400",
         "ex:PROPERTY_C2_400",
@@ -559,5 +557,4 @@ ex:IFPEN_LIB_CEL_26_402 a lbco:full_cell,
         "ex:PROPERTY_C2_402",
         "ex:PROPERTY_C3_402" .
 
-ex:IFPEN_LIB_PRC_25_321 a lbco:electrolyte,
-        lbco:negative_electrode .
+ex:IFPEN_LIB_PRC_25_321 a lbco:electrolyte .
