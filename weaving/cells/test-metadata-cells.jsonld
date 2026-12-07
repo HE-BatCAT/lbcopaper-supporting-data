@@ -25,7 +25,7 @@
       "@type": "@id"
     },
     "computedOn": {
-      "@id": "https://www.w3.org/TR/vocab-dqv/#dqv:computedOn",
+      "@id": "https://www.w3.org/TR/vocab-dqv/#computedOn",
       "@type": "@id",
       "@context": {
         "@base": "https://www.example.com/distribution/",

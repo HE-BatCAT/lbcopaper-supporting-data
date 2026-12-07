@@ -212,28 +212,28 @@ ex:PROPERTY_C1_399 a lbco:full_cell_capacity ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
             dqv:isMeasurementOf "ex:charge" ;
             dqv:value 2.28e+00 ] ;
-    ns1:dqv:computedOn <http://issemantic.net/9f9b19f495b1d64e2a576ff09217157b> .
+    ns1:computedOn <http://issemantic.net/9f9b19f495b1d64e2a576ff09217157b> .
 
 ex:PROPERTY_C1_400 a lbco:full_cell_capacity ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
             dqv:isMeasurementOf "ex:charge" ;
             dqv:value 2.28e+00 ] ;
-    ns1:dqv:computedOn <http://issemantic.net/d968526b1b31c7a1157b20cd82c97481> .
+    ns1:computedOn <http://issemantic.net/d968526b1b31c7a1157b20cd82c97481> .
 
 ex:PROPERTY_C1_401 a lbco:full_cell_capacity ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
             dqv:isMeasurementOf "ex:charge" ;
             dqv:value 2.09e+00 ] ;
-    ns1:dqv:computedOn <http://issemantic.net/d395b76b826f7e390ca0f67c0f81d798> .
+    ns1:computedOn <http://issemantic.net/d395b76b826f7e390ca0f67c0f81d798> .
 
 ex:PROPERTY_C1_402 a lbco:full_cell_capacity ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
             dqv:isMeasurementOf "ex:charge" ;
             dqv:value 2.09e+00 ] ;
-    ns1:dqv:computedOn <http://issemantic.net/1ca048ae6ecefea1c76bfc881c002a1f> .
+    ns1:computedOn <http://issemantic.net/1ca048ae6ecefea1c76bfc881c002a1f> .
 
 ex:PROPERTY_C2_399 a lbco:cell_minimum_voltage ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
