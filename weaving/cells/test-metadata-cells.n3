@@ -110,7 +110,7 @@ ex:PROPERTY_4 a lbco:electrode_surface_area ;
             dqv:isMeasurementOf ex:surface_area ] .
 
 ex:PROPERTY_C1 a lbco:full_cell_capacity ;
-    dqv:computedOn <http://issemantic.net/9f9b19f495b1d64e2a576ff09217157b> ;
+    dqv:computedOn <https://www.example.com/distribution/9f9b19f495b1d64e2a576ff09217157b> ;
     dqv:hasQualityMeasurement [ a dqv:QualityMeasurement ;
             sdmxa:unitMeasure <http://qudt.org/vocab/unit/MilliA-HR> ;
             dqv:isMeasurementOf ex:charge ] .
